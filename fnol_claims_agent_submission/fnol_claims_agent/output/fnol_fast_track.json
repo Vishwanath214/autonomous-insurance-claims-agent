@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policyNumber": "POL-2026-1001",
+    "policyholderName": "Rahul Sharma",
+    "effectiveDates": "01/01/2026 - 31/12/2026",
+    "incidentDate": "05/07/2026",
+    "incidentTime": "14:30",
+    "location": "Bengaluru, Karnataka",
+    "description": "Rear bumper damaged in a low-speed parking collision.",
+    "claimant": "Rahul Sharma",
+    "thirdParties": "None",
+    "contactDetails": "rahul@example.com, +91 9000000000",
+    "assetType": "Car",
+    "assetId": "KA01AB1234",
+    "estimatedDamage": 18000.0,
+    "claimType": "Vehicle Damage",
+    "attachments": "photos.jpg, estimate.pdf",
+    "initialEstimate": 17500.0
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Estimated damage (18000.00) is below the 25,000 threshold."
+}

@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policyNumber": "POL-2026-1002",
+    "policyholderName": "Ananya Rao",
+    "effectiveDates": "01/01/2026 - 31/12/2026",
+    "incidentDate": "06/07/2026",
+    "incidentTime": "09:15",
+    "location": "Mysuru, Karnataka",
+    "description": "Two-vehicle collision; claimant reported physical injury.",
+    "claimant": "reported physical injury.",
+    "thirdParties": "Other vehicle driver",
+    "contactDetails": "ananya@example.com",
+    "assetType": "Car",
+    "assetId": "KA09XY4321",
+    "estimatedDamage": 50000.0,
+    "claimType": "Injury",
+    "attachments": "medical_report.pdf, photos.zip",
+    "initialEstimate": 52000.0
+  },
+  "missingFields": [],
+  "recommendedRoute": "Specialist Queue",
+  "reasoning": "Claim type is injury and requires specialist handling."
+}

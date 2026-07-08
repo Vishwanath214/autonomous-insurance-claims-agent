@@ -1,0 +1,16 @@
+Policy Number: POL-2026-1001
+Policyholder Name: Rahul Sharma
+Effective Dates: 01/01/2026 - 31/12/2026
+Incident Date: 05/07/2026
+Incident Time: 14:30
+Location: Bengaluru, Karnataka
+Description: Rear bumper damaged in a low-speed parking collision.
+Claimant: Rahul Sharma
+Third Parties: None
+Contact Details: rahul@example.com, +91 9000000000
+Asset Type: Car
+Asset ID: KA01AB1234
+Estimated Damage: 18000
+Claim Type: Vehicle Damage
+Attachments: photos.jpg, estimate.pdf
+Initial Estimate: 17500

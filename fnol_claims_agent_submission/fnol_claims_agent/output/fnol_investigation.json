@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policyNumber": "POL-2026-1003",
+    "policyholderName": "Kiran Kumar",
+    "effectiveDates": "01/01/2026 - 31/12/2026",
+    "incidentDate": "07/07/2026",
+    "incidentTime": "23:10",
+    "location": "Bengaluru, Karnataka",
+    "description": "Statements appear inconsistent and the incident may have been staged.",
+    "claimant": "Kiran Kumar",
+    "thirdParties": "Unknown",
+    "contactDetails": "kiran@example.com",
+    "assetType": "Car",
+    "assetId": "KA05CD7788",
+    "estimatedDamage": 80000.0,
+    "claimType": "Vehicle Damage",
+    "attachments": "statement.pdf",
+    "initialEstimate": 75000.0
+  },
+  "missingFields": [],
+  "recommendedRoute": "Investigation Flag",
+  "reasoning": "Description contains suspicious term(s): inconsistent, staged."
+}

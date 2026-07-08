@@ -1,0 +1,16 @@
+Policy Number: POL-2026-1002
+Policyholder Name: Ananya Rao
+Effective Dates: 01/01/2026 - 31/12/2026
+Incident Date: 06/07/2026
+Incident Time: 09:15
+Location: Mysuru, Karnataka
+Description: Two-vehicle collision; claimant reported physical injury.
+Claimant: Ananya Rao
+Third Parties: Other vehicle driver
+Contact Details: ananya@example.com
+Asset Type: Car
+Asset ID: KA09XY4321
+Estimated Damage: 50000
+Claim Type: Injury
+Attachments: medical_report.pdf, photos.zip
+Initial Estimate: 52000
